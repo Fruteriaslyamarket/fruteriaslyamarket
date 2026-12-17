@@ -56,7 +56,7 @@
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1778601368649-ebg5x.jpeg",
     "featured": false,
     "offer": false,
-    "weeklyBasket": true,
+    "weeklyBasket": false,
     "pricePerUnit": 0.7
   },
   {
@@ -120,7 +120,7 @@
     "offer": true,
     "oldPrice": 3.5,
     "pricePerUnit": 0.65,
-    "weeklyBasket": true
+    "weeklyBasket": false
   },
   {
     "id": "judias-verdes",
@@ -232,7 +232,8 @@
     "unit": "malla 500gm",
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1778602169836-hpfet.jpeg",
     "featured": true,
-    "offer": false
+    "offer": false,
+    "weeklyBasket": true
   },
   {
     "id": "berenjenas",
@@ -264,7 +265,8 @@
     "unit": "kg",
     "image": "https://images.unsplash.com/photo-1691480291894-75229c2bfd44?auto=format&fit=crop&w=900&q=70",
     "offer": false,
-    "pricePerUnit": 0.35
+    "pricePerUnit": 0.35,
+    "weeklyBasket": true
   },
   {
     "id": "calabaza",
@@ -951,7 +953,8 @@
     "unit": "kg",
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1778767276994-g6j9t.jpeg",
     "offer": false,
-    "pricePerUnit": 0.5
+    "pricePerUnit": 0.5,
+    "weeklyBasket": true
   },
   {
     "id": "manzana-granny-smith",
@@ -986,7 +989,7 @@
     "featured": true,
     "offer": false,
     "pricePerUnit": 0.55,
-    "weeklyBasket": true
+    "weeklyBasket": false
   },
   {
     "id": "manzana-virgen-doncella",
@@ -1147,7 +1150,8 @@
     "category": "exoticas",
     "price": 2.5,
     "unit": "ud",
-    "image": "https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=900&q=70"
+    "image": "https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=900&q=70",
+    "weeklyBasket": true
   },
   {
     "id": "pina-normal",
@@ -1177,7 +1181,8 @@
     "price": 1.8,
     "unit": "kg",
     "image": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=900&q=70",
-    "pricePerUnit": 0.2
+    "pricePerUnit": 0.2,
+    "weeklyBasket": true
   },
   {
     "id": "banana-monte",
@@ -1206,7 +1211,8 @@
       ]
     },
     "offer": false,
-    "pricePerUnit": 0.3
+    "pricePerUnit": 0.3,
+    "weeklyBasket": false
   },
   {
     "id": "pomelos",
@@ -1250,7 +1256,8 @@
     "unit": "kg",
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1778768390665-eg2qn.webp",
     "offer": false,
-    "pricePerUnit": 0.3
+    "pricePerUnit": 0.3,
+    "weeklyBasket": true
   },
   {
     "id": "lima",
@@ -1510,7 +1517,8 @@
     "price": 3.99,
     "unit": "Ud",
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1778774557945-f7n08.jpg",
-    "offer": false
+    "offer": false,
+    "weeklyBasket": true
   },
   {
     "id": "almidon-de-yuca",
@@ -1649,7 +1657,8 @@
     "price": 3.49,
     "unit": "kg",
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1778775340215-7puzi.jpg",
-    "offer": false
+    "offer": false,
+    "weeklyBasket": true
   },
   {
     "id": "harina-fina-de-almortas",
@@ -1798,7 +1807,8 @@
     "unit": "kg",
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1797546827977-458qb.jpg",
     "offer": false,
-    "featured": true
+    "featured": true,
+    "weeklyBasket": true
   },
   {
     "id": "mandarina-de-rama",
