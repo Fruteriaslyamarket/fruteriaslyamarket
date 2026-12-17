@@ -51,7 +51,7 @@
     "name": "Puerros",
     "description": "Aromáticos, ideales para cremas y caldos.",
     "category": "verduras",
-    "price": 2.99,
+    "price": 2.45,
     "unit": "Kg",
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1778601368649-ebg5x.jpeg",
     "featured": false,
@@ -69,7 +69,7 @@
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1778601389060-8e6sg.jpeg",
     "featured": false,
     "offer": false,
-    "weeklyBasket": true,
+    "weeklyBasket": false,
     "pricePerUnit": 0.5
   },
   {
@@ -149,7 +149,7 @@
     "name": "Zanahoria",
     "description": "Dulces y frescas, recién lavadas.",
     "category": "verduras",
-    "price": 1.6,
+    "price": 1.25,
     "unit": "kg",
     "image": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=900&q=70",
     "offer": false,
@@ -261,7 +261,7 @@
     "name": "Calabacín",
     "description": "Tierno y versátil para cocinar.",
     "category": "verduras",
-    "price": 1.55,
+    "price": 1.99,
     "unit": "kg",
     "image": "https://images.unsplash.com/photo-1691480291894-75229c2bfd44?auto=format&fit=crop&w=900&q=70",
     "offer": false,
@@ -305,7 +305,7 @@
     "name": "Lechuga Iceberg",
     "description": "Muy crujiente, ideal para ensaladas frescas.",
     "category": "ensaladas",
-    "price": 1.99,
+    "price": 1.25,
     "unit": "ud",
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1778766388875-g6rs0.jpeg",
     "offer": false,
@@ -432,10 +432,10 @@
     "name": "Tomate Ensalada",
     "description": "Jugoso, perfecto en crudo.",
     "category": "tomates",
-    "price": 3.94,
+    "price": 2.99,
     "unit": "kg",
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1778602915365-ufq8w.jpeg",
-    "featured": true,
+    "featured": false,
     "offer": false,
     "pricePerUnit": 0.5
   },
@@ -444,11 +444,12 @@
     "name": "Tomate Pera",
     "description": "Carnoso, ideal para salsas.",
     "category": "tomates",
-    "price": 3.94,
+    "price": 2.25,
     "unit": "kg",
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1778602995409-fs1ug.jpeg",
-    "featured": true,
-    "offer": false
+    "featured": false,
+    "offer": false,
+    "weeklyBasket": true
   },
   {
     "id": "tomate-raf-verde",
@@ -942,7 +943,7 @@
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1778767222309-vpq7p.jpeg",
     "offer": false,
     "pricePerUnit": 0.55,
-    "featured": true
+    "featured": false
   },
   {
     "id": "manzana-golden-altide",
@@ -954,7 +955,7 @@
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1778767276994-g6j9t.jpeg",
     "offer": false,
     "pricePerUnit": 0.5,
-    "weeklyBasket": true
+    "weeklyBasket": false
   },
   {
     "id": "manzana-granny-smith",
@@ -1031,7 +1032,7 @@
     "name": "Pera de Agua",
     "description": "Refrescante y muy jugosa.",
     "category": "manzanas-peras",
-    "price": 2.65,
+    "price": 2.15,
     "unit": "kg",
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1778767687884-dra50.jpeg",
     "offer": false,
@@ -1054,11 +1055,10 @@
     "name": "Pera Conferencia Belga",
     "description": "Calibre selecto, sabor intenso.",
     "category": "manzanas-peras",
-    "price": 2.6,
+    "price": 2.49,
     "unit": "kg",
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1778767779467-5hqll.jpeg",
     "offer": false,
-    "pricePerUnit": 0.5,
     "weeklyBasket": true,
     "featured": true
   },
@@ -1118,7 +1118,7 @@
     "image": "https://images.unsplash.com/photo-1697434467948-50f3d674dee1?auto=format&fit=crop&w=900&q=70",
     "pricePerUnit": 0.6,
     "offer": false,
-    "weeklyBasket": true,
+    "weeklyBasket": false,
     "featured": true
   },
   {
@@ -1257,7 +1257,7 @@
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1778768390665-eg2qn.webp",
     "offer": false,
     "pricePerUnit": 0.3,
-    "weeklyBasket": true
+    "weeklyBasket": false
   },
   {
     "id": "lima",
@@ -1514,7 +1514,7 @@
     "name": "Huevos L 12 ",
     "description": "Grandes ",
     "category": "verduras",
-    "price": 3.99,
+    "price": 3.5,
     "unit": "Ud",
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1778774557945-f7n08.jpg",
     "offer": false,
