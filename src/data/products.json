@@ -1284,7 +1284,7 @@
     "name": "Naranja Fontestad",
     "description": "Selecciona las que quieras.",
     "category": "citricos",
-    "price": 4.95,
+    "price": 3.95,
     "unit": "kg",
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1778768569402-inatm.webp",
     "offer": false,
@@ -1768,6 +1768,36 @@
     "price": 3.95,
     "unit": "kg",
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1791209051564-h3bo2.webp",
+    "offer": false
+  },
+  {
+    "id": "mandarina-fontestad",
+    "name": "mandarina fontestad",
+    "description": "",
+    "category": "citricos",
+    "price": 4.95,
+    "unit": "kg",
+    "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1797546659988-f5vju.jpg",
+    "offer": false
+  },
+  {
+    "id": "naranja-lolita",
+    "name": "Naranja lolita",
+    "description": "",
+    "category": "citricos",
+    "price": 2.95,
+    "unit": "kg",
+    "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1797546827977-458qb.jpg",
+    "offer": false
+  },
+  {
+    "id": "mandarina-de-rama",
+    "name": "mandarina de rama",
+    "description": "",
+    "category": "citricos",
+    "price": 1.95,
+    "unit": "kg",
+    "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1797546965837-hkypn.jpg",
     "offer": false
   }
 ]
