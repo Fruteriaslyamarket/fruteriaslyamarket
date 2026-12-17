@@ -1518,7 +1518,7 @@
     "unit": "Ud",
     "image": "https://raw.githubusercontent.com/Fruteriaslyamarket/fruteriaslyamarket/main/public/images/1778774557945-f7n08.jpg",
     "offer": false,
-    "weeklyBasket": true
+    "weeklyBasket": false
   },
   {
     "id": "almidon-de-yuca",
